@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://squadmind.ai/?utm_source=github&utm_medium=profile">
-    <img src="https://raw.githubusercontent.com/Squadmindai/.github/main/profile/banner.png" alt="Squadmind" width="600">
+    <img src="https://raw.githubusercontent.com/Squadmindai/.github/main/profile/banner.png?v2" alt="Squadmind" width="100%">
   </a>
 </p>
 
